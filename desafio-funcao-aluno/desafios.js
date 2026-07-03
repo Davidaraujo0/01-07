@@ -180,12 +180,13 @@ saudarPadrao("Carla");   // PREVEJA:  ______
    Responda nos comentários abaixo, com suas próprias palavras:
 
    1) O que é uma função?  (uma frase sua)
-      R: ______________________________________________
+      R: Uma função é um bloco de código que a gente cria pra reaporveitar e executar uma tafera quando quiser
 
-   2) Complete: "Eu uso 'return' quando eu quero ___________________."
+   2) Complete: "Eu uso 'return' quando eu quero Eu uso 'return' quando eu quero devolver um valor para fora da função e usar ele depois
 
    3) Qual a diferença entre CRIAR e CHAMAR uma função?
-      R: ______________________________________________
+      R: CRIAR é descrever a função com function.
+      CHAMAR é usar o nome dela com () pra executar o código 
 
    Terminou tudo? Abra o desafio_aluno.md e leia o "PANORAMA":
    formas mais avançadas de função, só para conhecer.
