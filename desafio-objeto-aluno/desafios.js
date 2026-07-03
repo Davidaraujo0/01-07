@@ -141,6 +141,11 @@ console.log(pessoa.sobrenome);  // essa NÃO existe.  PREVEJA:  ______
          Depois:  let texto = ficha(pessoa);  console.log(texto);
    Resultado esperado: Maria tem 22 anos */
 // >>> sua resposta da TAREFA 9 <<<
+function ficha(p) {
+   return p.nome + " tem " + p.idade + " anos "
+}
+let texto = ficha(pessoa);
+console.log(texto);
 
 
 /* TAREFA 10  [CRIE]
@@ -151,7 +156,10 @@ console.log(pessoa.sobrenome);  // essa NÃO existe.  PREVEJA:  ______
          (o >= já devolve true/false sozinho, nem precisa de if!)
    Resultado esperado: true */
 // >>> sua resposta da TAREFA 10 <<<
-
+function ehMaiorDeIdade(p) {
+   return p.idade >= 18;
+}
+console.log(ehMaiorDeIdade(pessoa));
 
 
 /* ================= NÍVEL 4 — FÁBRICA DE OBJETOS ================= */
@@ -165,6 +173,10 @@ console.log(pessoa.sobrenome);  // essa NÃO existe.  PREVEJA:  ______
          que tenha nome e idade.
    Resultado esperado: Maria tem 22 anos / João tem 17 anos / false */
 // >>> sua resposta da TAREFA 11 <<<
+let colega = {nome: "João", idade: 17};
+console.log(ficha(pessoa));
+console.log(ficha(colega));
+console.log(ehMaiorDeIdade(colega));
 
 
 /* TAREFA 12  [CRIE]
@@ -180,6 +192,12 @@ console.log(pessoa.sobrenome);  // essa NÃO existe.  PREVEJA:  ______
    Mostre o nome e o preço de cada um.
    Resultado esperado: Caderno 20 / Caneta 5 / Mochila 90 */
 // >>> sua resposta da TAREFA 12 <<<
+function criarProduto(nome, preco) {
+   return {nome: nome, preco: preco};
+}
+let p1 = criarProduto("Caderno", 20);
+let p2 = criarProduto("Caneta", 5);
+let p3 = criarProduto("Mochila", 90);
 
 
 
